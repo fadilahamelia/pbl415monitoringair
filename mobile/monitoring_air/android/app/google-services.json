@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "528734157810",
+    "project_id": "hydrosmart-c89df",
+    "storage_bucket": "hydrosmart-c89df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528734157810:android:35114b6bae57148b46c96b",
+        "android_client_info": {
+          "package_name": "com.example.monitoring_air"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "528734157810-b3cj8a2lme4qb8q3be840n54njobaift.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.monitoring_air",
+            "certificate_hash": "8bcf9be763d97977a55e069a505a1aea621e8816"
+          }
+        },
+        {
+          "client_id": "528734157810-c3qbsggbdl34n2kcck01c9phl70sk2kk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.monitoring_air",
+            "certificate_hash": "4ca017de3391c50dc97a6e0bf4220bf4ed19428d"
+          }
+        },
+        {
+          "client_id": "528734157810-vmqepkq1v3v8q4ao45ff7jsc9hnu22f6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.monitoring_air",
+            "certificate_hash": "88e08cb62feac7982a73559005eec3dde1ec7271"
+          }
+        },
+        {
+          "client_id": "528734157810-f7p8k8n0eqe8sv1b8iq2nh6cfireppv5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx0SsOJzLU0OH_wTVcNUX4vZzJMYpR7Q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "528734157810-f7p8k8n0eqe8sv1b8iq2nh6cfireppv5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

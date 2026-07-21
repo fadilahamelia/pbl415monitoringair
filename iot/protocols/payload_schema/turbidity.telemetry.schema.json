@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pbl415.local/schemas/water-quality.telemetry.schema.json",
+  "title": "WaterQualityTelemetry",
+  "type": "object",
+  "required": [
+    "device_id",
+    "source_board",
+    "gateway_board",
+    "timestamp",
+    "ntu",
+    "ph",
+    "tds_ppm",
+    "temperature_c",
+    "raw_voltage"
+  ],
+  "properties": {
+    "device_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_board": {
+      "type": "string",
+      "enum": ["arduino_uno"]
+    },
+    "gateway_board": {
+      "type": "string",
+      "enum": ["esp32"]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ntu": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ph": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 14
+    },
+    "tds_ppm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "temperature_c": {
+      "type": "number",
+      "minimum": -20,
+      "maximum": 100
+    },
+    "raw_voltage": {
+      "type": "number",
+      "minimum": 0
+    },
+    "signal_rssi_dbm": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ok", "warning", "error"]
+    }
+  },
+  "additionalProperties": false
+}

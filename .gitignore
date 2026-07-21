@@ -1,0 +1,17 @@
+# Local secrets and environment files
+backend/.*
+backend/.env
+backend/.env.*
+backend/**/.env
+backend/**/.env.*
+!backend/.env.example
+
+# Dependency installs and build outputs
+**/node_modules/
+**/dist/
+**/build/
+
+# OAuth / service account secrets
+client_secret_*.json
+serviceAccountKey*.json
+firebase-service-account*.json
